@@ -1,0 +1,23 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/mcp-config.json",
+  "description": "舆策 SitePulse AI — 高德地图官方 MCP Server + 本地空间决策桥接配置（请将 YOUR_AMAP_WEB_KEY 替换为您在高德开放平台申请的 Web 服务 Key，切勿提交密钥至代码仓库）",
+  "mcpServers": {
+    "amap-maps-streamableHTTP": {
+      "url": "https://mcp.amap.com/mcp?key=${AMAP_API_KEY}"
+    },
+    "amap-maps-npx": {
+      "command": "npx",
+      "args": ["-y", "@amap/amap-maps-mcp-server"],
+      "env": {
+        "AMAP_MAPS_API_KEY": "${AMAP_API_KEY}"
+      }
+    },
+    "sitepulse-spatial-bridge": {
+      "command": "node",
+      "args": ["mcp/amap-spatial-server.mjs"],
+      "env": {
+        "AMAP_API_KEY": "${AMAP_API_KEY}"
+      }
+    }
+  }
+}
