@@ -3,6 +3,9 @@
 > **2026 第二届高德空间智能开发者大赛（探图者计划）· V2 图师 · 形式 B 参赛作品**
 >
 > 基于 **高德开放平台 MCP Server / Skill / CLI / Web 服务 API / 高德地图唤端 URI** 构建的全栈空间智能商业选址决策沙盘。
+>
+> - **在线演示（HTTPS 零 Key 即开即用）**：[https://dudu555-djiao.github.io/sitepulse-amap-2026/](https://dudu555-djiao.github.io/sitepulse-amap-2026/)
+> - **开源仓库（MIT License）**：[https://github.com/dudu555-djiao/sitepulse-amap-2026](https://github.com/dudu555-djiao/sitepulse-amap-2026)
 
 ---
 

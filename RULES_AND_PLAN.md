@@ -51,19 +51,24 @@
 
 ## 四、 V2 形式 B 提交材料清单（4 项齐全，提交前逐项核对）
 
-本项目 **「舆策 · SitePulse AI」** 专为 **形式 B（使用高德 AI 能力的应用）** 打造，覆盖官方全部 4 项必填材料：
+本项目 **「舆策 · SitePulse AI」** 专为 **形式 B（使用高德 AI 能力的应用）** 打造，非人工环节全部交付物已自动生成并完成实机核验：
 
 | 序号 | 官方必填项 | 本仓库对应产出与准备状态 |
 | :--- | :--- | :--- |
-| **1** | **形式 B《作品方案文档》**（PDF/Word，≥800 字，含官方 4 大章节） | ✅ 已完稿：[PROPOSAL_FORM_B.md](./PROPOSAL_FORM_B.md)（约 3,000 字，严格按「选题背景 / 项目介绍 / 商业价值 / 能力清单」编写，直接转 PDF 上传即可） |
-| **2** | **可运行作品**（优先级：① 在线部署地址 > ② GitHub 仓库 + README > ③ 安装包 zip） | ✅ 已构建完成并验证通过的 Vite 静态单页应用（`dist/` 可零配置 1 分钟部署至 Vercel / GitHub Pages / 魔搭创空间）+ 完整 GitHub 仓库结构与 [README.md](./README.md) |
-| **3** | **演示录屏**（完整操作录屏 ≤5 分钟，mp4/mov） | 🎬 **需本人录制（建议 2.5–3.5 分钟）**：演示城市/业态切换 → 等时圈图层与地图交互 → 财务压力测试滑块 → 空间 AI 副驾驶 MCP 工具链追踪 → 导出 HTML 报告 → 点击高德导航链接 & CLI 一键生成报告 |
-| **4** | **符合性声明**（官方模板签字扫描，pdf/png/jpg） | ✍️ **需本人签字**：在 [https://lbsai.amap.com/contests/tantuzhe](https://lbsai.amap.com/contests/tantuzhe) V2 申报页面下载官方《符合性声明》模板，本人手写签名后拍照/扫描上传 |
+| **1** | **形式 B《作品方案文档》**（PDF/Word，≥800 字，含官方 4 大章节） | ✅ **已生成可提交 A4 PDF（4 页，1.2 MB）**：[deliverables/舆策SitePulseAI_作品方案文档_郭涛.pdf](./deliverables/舆策SitePulseAI_作品方案文档_郭涛.pdf)（源码：[PROPOSAL_FORM_B.md](./PROPOSAL_FORM_B.md)，严格按「选题背景 / 项目介绍 / 商业价值 / 能力清单」编写，无缺字无乱码，直接上传） |
+| **2** | **可运行作品**（优先级：① 在线部署地址 > ② GitHub 仓库 + README > ③ 安装包 zip） | ✅ **已公网上线并完成 Playwright 0 报错验证**：<br>• **在线演示 HTTPS 地址**：[https://dudu555-djiao.github.io/sitepulse-amap-2026/](https://dudu555-djiao.github.io/sitepulse-amap-2026/)（HTTP 200，零 Key 即开即用）<br>• **公开开源仓库（MIT）**：[https://github.com/dudu555-djiao/sitepulse-amap-2026](https://github.com/dudu555-djiao/sitepulse-amap-2026) |
+| **3** | **演示录屏**（完整操作录屏 ≤5 分钟，mp4/mov） | ✅ **已录制 1080P 实机演示视频（79.9 秒 / 6.2 MB / H.264 30fps）**：`deliverables/舆策SitePulseAI_实机演示_1080P.mp4`（基于公网在线版实录：空间沙盘与 9 大等时圈图层 → 6 维 MCDM 权重/24h 潮汐/Huff 引力/财务压力测试/点位 PK → 多城市多业态切换 → 空间 AI 副驾驶 MCP 工具链追踪 → 高德 Key/MCP 弹窗 → 一键导出 HTML 报告与高德导航唤端） |
+| **4** | **符合性声明**（官方模板签字扫描，pdf/png/jpg） | ✍️ **唯一剩余人工步骤**：在 [https://lbsai.amap.com/contests/tantuzhe](https://lbsai.amap.com/contests/tantuzhe) V2 申报页面下载官方《符合性声明》模板，本人手写签名后拍照/扫描上传 |
 
 ---
 
-## 五、 12 月 27 日前 1 步冲刺时间表
+## 五、 12 月 27 日前 1 步冲刺时间表（仅剩人工登录与上传）
 
-1. **今天（10 分钟）**：访问 [https://lbsai.amap.com/contests/tantuzhe](https://lbsai.amap.com/contests/tantuzhe) 完成个人报名 → 领 2,000 积分 → 复制上方 3 轮提示词完成 **V1 图知认证** → 开启 V2 申报领 15,000 积分。
-2. **上线部署（5 分钟）**：将本仓库推送至 GitHub，并把 `dist/` 部署至 Vercel 或 GitHub Pages，拿到评委可直接点开的在线演示链接；同时在 [https://console.amap.com/dev/key/app](https://console.amap.com/dev/key/app) 申请 1 个免费高德 Web 服务 Key 用于录屏展示实时 API 切换。
-3. **打包提交（15 分钟）**：将 [PROPOSAL_FORM_B.md](./PROPOSAL_FORM_B.md) 导出 PDF → 录制 3 分钟操作演示视频 → 签署《符合性声明》→ 在 V2 申报页一次性核对上传（**切记提交后不可修改**）。
+1. **报名 & V1 速通（5 分钟）**：访问 [https://lbsai.amap.com/contests/tantuzhe](https://lbsai.amap.com/contests/tantuzhe) 完成个人报名 → 领 2,000 积分 → 复制上方第三节 3 轮提示词在高德千舆工作台完成 **V1 图知认证** → 开启 V2 申报领 15,000 积分。
+2. **签署《符合性声明》（2 分钟）**：在 V2 申报页下载官方模板，手写签字并拍照/扫描。
+3. **一次性核对上传（3 分钟，提交后不可修改）**：
+   - 在线作品地址填写：`https://dudu555-djiao.github.io/sitepulse-amap-2026/`
+   - 开源仓库地址填写：`https://github.com/dudu555-djiao/sitepulse-amap-2026`
+   - 上传《作品方案文档》：`deliverables/舆策SitePulseAI_作品方案文档_郭涛.pdf`
+   - 上传《演示录屏》：`deliverables/舆策SitePulseAI_实机演示_1080P.mp4`
+   - 上传签字版《符合性声明》并提交！
